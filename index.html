@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partrunner Hub — Onboarding & AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-screen"></div>
+
+  <!-- Sidebar -->
+  <nav id="sidebar" style="display:none">
+    <div class="sidebar-header">
+      <h1>🏰 PR Hub</h1>
+      <p class="subtitle">Onboarding & AI Learning</p>
+      <div class="sidebar-controls">
+        <div class="lang-toggle">
+          <button class="lang-btn active" onclick="setLang('es')">ES</button>
+          <button class="lang-btn" onclick="setLang('en')">EN</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" id="theme-btn" title="Cambiar tema">🌙</button>
+      </div>
+    </div>
+    <div id="user-badge" class="user-badge-container"></div>
+    <ul class="nav-links">
+      <li><a href="#" data-page="home" class="active">Inicio</a></li>
+      <li><a href="#" data-page="mi-progreso">Mi Progreso</a></li>
+      <li class="nav-section" data-section="Operaciones">Operaciones</li>
+      <li><a href="#" data-page="casas">Las Casas</a></li>
+      <li><a href="#" data-page="clientes">Clientes</a></li>
+      <li><a href="#" data-page="kpis">KPIs & Dashboards</a></li>
+      <li><a href="#" data-page="reuniones">Reuniones & Cadencia</a></li>
+      <li class="nav-section" data-section="AI & Digitalización">AI & Digitalización</li>
+      <li><a href="#" data-page="mandamientos">Mandamientos</a></li>
+      <li><a href="#" data-page="prompts">Prompts Útiles</a></li>
+      <li><a href="#" data-page="limites">Límites & Seguridad</a></li>
+      <li><a href="#" data-page="faq">FAQ</a></li>
+      <li class="nav-section" data-section="Aprendizaje">Aprendizaje</li>
+      <li><a href="#" data-page="lms">Mini-LMS</a></li>
+      <li><a href="#" data-page="hackathons">Hackathons</a></li>
+      <li><a href="#" data-page="recursos">Recursos</a></li>
+      <li class="nav-section" data-section="Equipo">Equipo</li>
+      <li><a href="#" data-page="roles">Roles & Skills</a></li>
+      <li><a href="#" data-page="equipo">Equipo</a></li>
+      <li id="nav-admin" style="display:none"><a href="#" data-page="admin">Admin</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main content -->
+  <main id="content" style="display:none">
+    <!-- Pages rendered by JS -->
+  </main>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
